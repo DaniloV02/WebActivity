@@ -2,7 +2,6 @@
   <div>
     <main class="food-banner">
       <img class="food-banner-img" src="../assets/pancakes-1851249_1280.jpg" alt="Banner de comida">
-      <div class="food-banner-overlay"></div>
       <div class="food-banner-text">
         <h1>Comidas Deliciosas</h1>
         <p>Empieza tu día con energía</p>
@@ -22,23 +21,19 @@ export default {
   width: 100%;
   height: 400px;
   position: relative;
-  overflow: hidden;
+  border: 2px solid #000; 
+  background: #f0f0f0; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px; 
 }
 
 .food-banner-img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center center;
-}
-
-.food-banner-overlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.6));
+  opacity: 0.6; 
 }
 
 .food-banner-text {
@@ -46,18 +41,19 @@ export default {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  color: #fff;
   text-align: center;
+  color: #000; 
+  background: rgba(255,255,255,0.7); 
+  padding: 10px 20px;
+  border: 1px solid #000;
 }
 
 .food-banner-text h1 {
-  font-size: 2.5rem;
+  font-size: 1.8rem;
   margin-bottom: 10px;
 }
 
 .food-banner-text p {
-  font-size: 1.2rem;
-  margin-bottom: 20px;
+  font-size: 1rem;
 }
-
 </style>

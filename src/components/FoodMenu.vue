@@ -2,10 +2,10 @@
   <div>
     <nav class="food-menu">
       <ul>
-          <li>🏠 INICIO</li>
-          <li>📋 MENÚ</li>
-          <li>🎁 PROMOCIONES</li>
-          <li>📞 CONTACTO</li>
+        <li>INICIO</li>
+        <li>MENÚ</li>
+        <li>PROMOCIONES</li>
+        <li>CONTACTO</li>
       </ul>
     </nav>
   </div>
@@ -27,7 +27,8 @@ export default {
 .food-menu {
   width: 100%;
   height: 80px;
-  background-color: #d84315; 
+  background-color: #f5f5f5; 
+  border-bottom: 2px solid #000; 
   display: flex;
   justify-content: center;
   align-items: center;
@@ -39,15 +40,17 @@ export default {
   list-style: none;
   font-weight: bold;
   font-size: 1.1rem;
-  color: #fff;
+  color: #000;
 }
 
 .food-menu li {
   cursor: pointer;
+  border: 1px solid #000; 
+  padding: 5px 15px;
 }
 
 .food-menu li:hover {
-  color: #ffeb3b; 
+  background-color: #ddd; 
   transition: 0.3s;
 }
 </style>
